@@ -2,12 +2,8 @@
 
 你看看死亡后是怎么复活的。
 通过UI触发事件， 最终调用客户端avatar的本地方法，通过cellCall调用服务器def中的cell方法。
-```Java
-public static void main(String[]args){} //Java
-```
-```C#
-public static void main(String[]args){} //C#
-```
+
+```C++
 void Avatar::__init__()
 {
         // 注册事件
@@ -27,3 +23,4 @@ void Avatar::reqRelive(uint8 reliveType)
         DEBUG_MSG("Avatar::reqRelive(): reqRelive");
         cellCall("relive", reliveType);
 }
+```
