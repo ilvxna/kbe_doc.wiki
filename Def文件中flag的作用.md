@@ -1,0 +1,4 @@
+
+position是引擎底层属性， 不允许在def中定义。
+position为cell上的属性。
+至于这个flags你可以看引擎源码docs文件夹中的技术概览有图文解释
