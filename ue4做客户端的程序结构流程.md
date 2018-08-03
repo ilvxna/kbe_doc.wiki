@@ -29,5 +29,6 @@ void Avatar::reqRelive(uint8 reliveType)
 **答**：那是引擎默认功能，不需要太关心，总之帮你完成了。玩家的位置由kbmian设置到插件自动上报了。
 
 **问**：刚刚试了一下，确实要手动同步给服务器，不然只会在本地客户端才有
+
 **答**：只有服务器上继承proxy的实体， 在客户端为player时才可以提交信息到服务器上对应的实体。
 demo的avatar就是继承proxy的， 在选择角色时Account实体就是当前player， 进入游戏后avatar实体就是当前player， 把demo好好研究一遍。
