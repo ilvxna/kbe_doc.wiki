@@ -8,6 +8,7 @@ def call(e):
 但是className Entity类并没有
 isinstance是要是比较个int还可以但是如果是这种自定类别要怎么写呢 isinstance(e,Account)会报错没有宣告Account变数
 所以我要怎么用代码判断e的类别呢？
+
 **答**：
 ```python
 >>>>>>KBEngine.entities.items()
@@ -15,12 +16,15 @@ isinstance是要是比较个int还可以但是如果是这种自定类别要怎�
 
 >>>KBEngine.entities[2001]
 Space object at 0x04516C08.
+
 >>>s=_
 >>>s
 Space object at 0x04516C08.
+
 >>>import Space
 >>>isinstance(s, Space.Space)
 True
+
 >>>s.className == "Space"
 True
 
