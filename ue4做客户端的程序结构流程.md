@@ -5,6 +5,9 @@
 ```Java
 public static void main(String[]args){} //Java
 ```
+```C#
+public static void main(String[]args){} //C#
+```
 void Avatar::__init__()
 {
         // 注册事件
