@@ -1,5 +1,4 @@
 **问**：
-
 如图我试着实现一个Contact实体（通讯录），用于管理好友关系，同时定义了一个count属性BASE_AND_CLIENT类型的，那么问题来了
 1. Contact这个base Entity是否应该同步到客户端，如果要的话要怎么同步？
 2. Contact这个base Entity的client的应该None，要调用客户端的方法，是不是都要通过Avatar？
@@ -11,7 +10,7 @@ Api文档关于Base.Client的描述
 client是用于联系客户端的mailbox。这个属性是只读的，且如果这个base实体没有关联的客户端时属性是None。 
 类型： 只读 MAILBOX
 
-**答**:对，这样做都要通过avatar.
+**答**：对，这样做都要通过avatar.
 
 **问**：这样客户端的Avatar类会很臃肿啊，有没有什么好办法？难道用partial class 分离到多个文件？
 
