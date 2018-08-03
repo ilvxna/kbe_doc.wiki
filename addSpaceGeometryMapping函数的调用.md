@@ -1,0 +1,10 @@
+如果你需要导航， 有navmesh时则创建space之后你需要用这个高速系统加载资源才可以使用navemsh寻路。
+
+球球大作战demo，有一个问题就是服务端有一个实体叫做Room，请问Room这个实体的__init__方法什么时候执行呢，有什么标志吗？
+就是构造函数，构造时执行。base上创建的。createInNewSpace。
+
+客户端的onSetSpaceData方法什么时候调用呢？地图的尺寸等设置在哪里设置的？
+在进入地图时或服务器上设置值时。尺寸你自己写入spacedata。
+
+客户端在点击登录时，如果登录成功，会调用Login方法，传给插件层一个“login”消息，请问之后，在登录成功后，Cell层Avatar是怎么实例化的呢？因为我没有发现服务器里Base层的createCell方法被调用啊。
+调用createCellEntity才会创建cell。自己看demo跟一下
