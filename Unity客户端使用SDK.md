@@ -1,8 +1,8 @@
 u3d客户端使用sdk：
-demo例子代码Avatar.zip
+demo例子代码Avatar.zip。
 服务器中定义的包含客户端的实体都会自动生成 ***Base.cs的实体模块， def属性和方法都已经自动生成好， 需要用户继承这个模块例如：
      
-```c# public class Avatar : AvatarBase ```
+```c#   public class Avatar : AvatarBase                                                     ```
 
 继承后， 可以监听属性的改变和调用mailbox与服务器通讯以及监听服务器调用客户端的方法做适当编程， 例如触发事件告诉UI层
 
