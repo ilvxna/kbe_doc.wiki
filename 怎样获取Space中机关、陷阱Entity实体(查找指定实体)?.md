@@ -13,7 +13,7 @@ if id in KBEngine.entities : e = KBEngine.entities[id]
 **2**: 直接遍历:
 
 ```python
-KBEngine.entities，
+KBEngine.entities
 ```
 ```python
  for x in KBEngine.entities.values(): if x.className == "XXX"
