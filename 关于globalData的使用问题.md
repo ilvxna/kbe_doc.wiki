@@ -10,4 +10,17 @@ globalData从名字很容易理解， 是共享的数据，能够在所有的bas
 
 你要做好友公会之类的， 你可以思考一下spaces管理器， 你也实现一个这样的实体放到某个进程上进行管理就行了， globalData只需要方便的访问到这个管理器就行了。
 
-玩家上线可以通知管理器更新状态，下线也是，以及其他各种行为
+玩家上线可以通知管理器更新状态，下线也是，以及其他各种行为。
+
+
+KBEngine.globalData["Spaces"] = base
+
+如果Spaces在本进程中， 那么KBEngine.globalData["Spaces"]返回的是Spaces Entity， 如果不在本进程中， KBEngine.globalData["Spaces"]返回的是Spaces的mailbox.
+这里有一个规则， 本进程中永远不可能出现本进程中实体的mailbox， 所有在本进程中能找到实体的mailbox都会被自动转化为实体。
+
+你可以简单理解为mailbox就是实体的一个远程指针，在非当前进程只能使用这个远程的指针来访问到实体def方法。
+
+KBE中， 这个操作会自动将实体的mailbox同步到共享data中。
+
+mailbox在cellapp上是不稳定的， 随时可能迁移走， 其他进程中如果还保存了这个实体的cellmailbox很可能就是错的。
+例子中， 这里存储的是basemailbox， base是不会被迁移走的， 可以理解为实体生命周期内是稳定的，而这个实体销毁时会将globalData中这个数据清除掉。
