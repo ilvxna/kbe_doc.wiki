@@ -2,7 +2,7 @@ ID的设置http://kbengine.org/cn/docs/installation.html说得比较清楚了。
 
 至于修改start_server.sh就更简单了：
 例如：机器A
-```python
+```bash
 start_server.sh：
    
 #!/bin/sh
@@ -28,7 +28,7 @@ $KBE_BIN_PATH/cellappmgr --cid=5129652375332859700 --gus=6&
 
 
 机器B：
-```python
+```bash
 start_server.sh
 #!/bin/sh
 
