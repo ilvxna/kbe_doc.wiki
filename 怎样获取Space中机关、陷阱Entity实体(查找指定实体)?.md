@@ -26,7 +26,7 @@ KBEngine.entities， for x in KBEngine.entities.values(): if x.className == "XXX
 ```python 
 KBEngine.globalData["space1_reset"] = true 
 ```
- ,所有相关实体不断检查
+ 所有相关实体不断检查
 ```python 
 if KBEngine.globalData["space1_reset"] == ture: 
 ```
