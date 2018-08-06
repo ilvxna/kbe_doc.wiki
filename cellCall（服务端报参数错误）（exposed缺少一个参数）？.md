@@ -34,6 +34,6 @@ S_ERR    cellapp01 24906 8001  [2015-04-13 15:37:39 618] - TypeError: requestHan
 这里有一个潜规则， 在cellapp上所有的exposed接口， 第一个参数是调用者的ID， 因为在客户端可以直接调用某个NPC的某个暴露的方法， 那么在NPC那个方法的第一个参数ID就是你这个玩家， 可以用此ID判断调用者合法性。
 
 你这个方法在def中给定了2个参数， 那么在脚本中应该是
-def requestHandsUp(self, callerID， desEntityId, isValue):
+```python def requestHandsUp(self, callerID， desEntityId, isValue):```
 
 你客户端调用是正确的， 只是服务端少了一个潜规则参数。
