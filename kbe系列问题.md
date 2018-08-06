@@ -60,6 +60,7 @@ isPlayer只能判断是否是你自己。
 
 **10**：
 不要总是盯着enterworld这一个事件，这个事件是引擎级的事件， 而引擎一个原始的entity是没有任何其他数据的， modelID是脚本逻辑层自己定义的allClients属性， 因此你需要在其他事件中得到这个信息。
+
 KBE引擎层的事件有
 https://github.com/kbengine/kbengine_ue4_plugins
 看readme。
@@ -79,4 +80,7 @@ void AGameModeWorld::set_modelID_Implementation(const UKBEventData* pEventData)
                 pAGameEntity->modelID = pData->modelID;
 }
 ```
-好好理解现在的底层和渲染层的数据交互模式
+好好理解现在的底层和渲染层的数据交互模式.
+
+**12**：由于enterworld时并没有modelID， 所以第一次你可以创建actor不要附加模型， 当set_modelID_Implementation触发之后再给这个actor附加指定的模型
+
