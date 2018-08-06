@@ -13,7 +13,10 @@ if id in KBEngine.entities : e = KBEngine.entities[id]
 **2**: 直接遍历:
 
 ```python
-KBEngine.entities， for x in KBEngine.entities.values(): if x.className == "XXX"
+KBEngine.entities，
+```
+```python
+ for x in KBEngine.entities.values(): if x.className == "XXX"
 ```
 
  就可以得到所有指定类型的实体了, 如果只需要搜集某个space中的某类实体， 可以再加个判断
