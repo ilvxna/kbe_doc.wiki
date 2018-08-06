@@ -12,9 +12,10 @@ globalData从名字很容易理解， 是共享的数据，能够在所有的bas
 
 玩家上线可以通知管理器更新状态，下线也是，以及其他各种行为。
 
-
+**答**：
+```python 
 KBEngine.globalData["Spaces"] = base
-
+```
 如果Spaces在本进程中， 那么KBEngine.globalData["Spaces"]返回的是Spaces Entity， 如果不在本进程中， KBEngine.globalData["Spaces"]返回的是Spaces的mailbox.
 这里有一个规则， 本进程中永远不可能出现本进程中实体的mailbox， 所有在本进程中能找到实体的mailbox都会被自动转化为实体。
 
