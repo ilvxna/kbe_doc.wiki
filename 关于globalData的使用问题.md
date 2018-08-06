@@ -17,8 +17,13 @@ globalData从名字很容易理解， 是共享的数据，能够在所有的bas
 KBEngine.globalData["Spaces"] = base
 ```
 如果Spaces在本进程中， 那么
+
 ```python KBEngine.globalData["Spaces"]```
-返回的是Spaces Entity， 如果不在本进程中，```python KBEngine.globalData["Spaces"]```返回的是Spaces的mailbox.
+
+返回的是Spaces Entity， 如果不在本进程中，
+```python KBEngine.globalData["Spaces"]```
+
+返回的是Spaces的mailbox.
 这里有一个规则， 本进程中永远不可能出现本进程中实体的mailbox， 所有在本进程中能找到实体的mailbox都会被自动转化为实体。
 
 你可以简单理解为mailbox就是实体的一个远程指针，在非当前进程只能使用这个远程的指针来访问到实体def方法。
