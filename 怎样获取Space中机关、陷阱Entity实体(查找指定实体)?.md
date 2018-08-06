@@ -10,16 +10,24 @@ if id in KBEngine.entities : e = KBEngine.entities[id]
 ```
 就得到实体了。
 
-**2**: 直接遍历
+**2**: 直接遍历:
+
 ```python
 KBEngine.entities， for x in KBEngine.entities.values(): if x.className == "XXX"
 ```
+
  就可以得到所有指定类型的实体了, 如果只需要搜集某个space中的某类实体， 可以再加个判断
+
 ```python
  if e.spaceID == spaceID。
 ```
+
 **3**: 你还可以将思路反过来， 例如：在KBEngine.globalData中放置一个相关space的状态
 ```python 
-KBEngine.globalData["space1_reset"] = true ```, 所有相关实体不断检查
-```python if KBEngine.globalData["space1_reset"] == ture: ```
+KBEngine.globalData["space1_reset"] = true 
+```,
+ 所有相关实体不断检查
+```python 
+if KBEngine.globalData["space1_reset"] == ture: 
+```
 条件合法则重置自己，虽然这个例子某些情况下比上面耗一点，但是一个思路，你可以想想
