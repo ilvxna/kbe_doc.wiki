@@ -59,6 +59,7 @@ D:\demo\kbengine_demos_assets-0.7.0\scripts\base\interfaces\GameObject.py:
 KBEngine.globalData["GameMgr"] 
 ```
  但是取不到里面的数据；
+
 **答**：
 
 先要向globalData注册， 看demo。
