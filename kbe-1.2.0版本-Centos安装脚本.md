@@ -30,7 +30,7 @@ rm -rf mysql-community-release-el7-5.noarch*
 
 #kbe文件准备开始
 echo "下载kbe[注意版本]"
-wget https://github.com/kbengine/kbengine/archive/v0.9.18.zip
+wget https://github.com/kbengine/kbengine/archive/v1.2.0.zip
 
 echo "解压kbe"
 unzip *.zip
