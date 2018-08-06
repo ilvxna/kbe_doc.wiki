@@ -47,7 +47,9 @@ D:\demo\kbengine_demos_assets-0.7.0\scripts\base\interfaces\GameObject.py:
 
 这个吗？
 
-**答**：对。
+**答**：
+对。
+
 
 **问**：
 
