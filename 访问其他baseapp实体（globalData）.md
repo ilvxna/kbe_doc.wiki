@@ -33,6 +33,7 @@ def onBaseAppReady(isBootstrap):
 不能直接访问到。
 
 你可以参考demo怎么访问Spaces的。
+
 **问**：
 
 D:\demo\kbengine_demos_assets-0.7.0\scripts\base\interfaces\GameObject.py:
@@ -45,17 +46,21 @@ D:\demo\kbengine_demos_assets-0.7.0\scripts\base\interfaces\GameObject.py:
 ```
 
 这个吗？
-答：对。
-问：
+
+**答**：对。
+
+**问**：
+
 还是有问题，试了各种办法，如果开2个baseapp，另外一个玩家登陆进来，在不用的baseapp里面
 获取全局
 ```python
 KBEngine.globalData["GameMgr"] 
 ```
  但是取不到里面的数据；
-答：
+**答**：
 
 先要向globalData注册， 看demo。
+
 ```python
 class GameMgr(KBEngine.Base, GameObject):
         def __init__(self):
