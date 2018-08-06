@@ -3,6 +3,7 @@
 
 **答**：
 方法很多
+
 **1**： 机关创建的时候将自己注册给space实体， 例如：space实体有spaceEntity.xxxEntityIDs, 想找到所有相关实体就遍历这个id表， 然后if id in KBEngine.entities : e = KBEngine.entities[id]就得到实体了。
 
 **2**: 直接遍历KBEngine.entities， for x in KBEngine.entities.values(): if x.className == "XXX" 就可以得到所有指定类型的实体了, 如果只需要搜集某个space中的某类实体， 可以再加个判断 if e.spaceID == spaceID。
