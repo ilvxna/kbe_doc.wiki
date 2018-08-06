@@ -1,4 +1,4 @@
-**1、** 
+**1** ：
 mysql_errno=1045, mysql_error=Access denied for user 'kbe'@'localhost' (using password: YES)
 
 这个错误是mysql直接报出的。
