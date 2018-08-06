@@ -1,5 +1,6 @@
 **问**：
 globalData设计的目的是什么？我只看到demo里面吧spaces放里面，就是保存一个space的管理器，demo里面并没有一个avatar的管理器，比如加好友之类的操作查找指定名字的avatar，就应该通过管理器来吧，我想把所有avatar放入globalData里面是否合适？
+
 **答**：
 globalData从名字很容易理解， 是共享的数据，能够在所有的baseapps与cellapps进程之间同步数据。
 
