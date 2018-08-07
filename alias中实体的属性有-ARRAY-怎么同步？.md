@@ -40,3 +40,17 @@
 ···
 我在服务器给角色定义了一个宠物列表，  PET_INFOS 脚本是跟角色列表一样的写法。 但是我在向客户端同步宠物数据的时候PET_INFOS的skillList字段属性会报错，这个结构同步的时候需要怎么才可以呢？
 
+**答**：
+出什么错？ 是客户端出错？
+
+demo的角色列表不也同步挺好的？AVATAR_INFOS_LIST本身就是字典中包含了数组
+```xml
+        <AVATAR_INFOS_LIST>        FIXED_DICT
+                <implementedBy>AVATAR_INFOS.avatar_info_list_inst</implementedBy>
+                <Properties>
+                        <values>
+                                <Type>        ARRAY <of> AVATAR_INFOS </of>        </Type>
+                        </values>
+                </Properties>
+        </AVATAR_INFOS_LIST>
+```
