@@ -37,7 +37,7 @@
             </values>
         </Properties>
     </PET_INFOS_LIST>
-···
+```
 我在服务器给角色定义了一个宠物列表，  PET_INFOS 脚本是跟角色列表一样的写法。 但是我在向客户端同步宠物数据的时候PET_INFOS的skillList字段属性会报错，这个结构同步的时候需要怎么才可以呢？
 
 **答**：
