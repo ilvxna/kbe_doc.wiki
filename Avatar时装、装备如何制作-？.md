@@ -1,0 +1,2 @@
+问：
+现在需要实现时装、装备的功能，思路是应该将Avatar进行拓展，目前我的想法是做了一个Cloth类，里面实现的对服务器做的请求，然后将Avatar里面加入一个Cloth类（图1）的成员变量，服务器回调的函数都全部写在Avatar（图2）中，现在出现一个问题，在其他角色进入游戏世界的时候，底层回调用Client_onEntityEnterWorld(MemoryStream stream)这个函数（图3），在这个函数里面进行Entity的组装，我现在想知道的是，我如何从这个stream去获取服务器传给我的Cloth的信息，我需要这个信息去对entity进行组装。我看这个里面基本都是stream.readInt32()这一类的方法，难不成我要以后往Avatar中加入装备、技能、属性等信息的时候还要去拓展这个stream？
