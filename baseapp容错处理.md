@@ -1,5 +1,6 @@
 **问**：
 我们最近测试baseapp的负载均衡和容错处理，发现一个Bug：
+
 测试经过：
 有两台服务器，
 server1作为主服务器，部署各个mgr，以及一个baseapp,一个cellapp,loginapp,
@@ -10,6 +11,7 @@ server2作为负载服务器，部署一个baseapp,cellapp,loginapp
 client与服务器断开。
 
 发现问题如下：
+
 1.关闭client后，用原账号登陆，提示错误，无法登陆。但是用其他账号登陆可以。
 原有账号没有下线，也无法下线。只有在server1，server2都重启服务的情况下才能恢复。
 2.关闭base app后，手动命令重启后，有些资源没有正确加载。如何在我关闭baseapp后重新启用。
