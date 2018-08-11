@@ -4,12 +4,15 @@
 
 **答**：
 看scripts/interface目录中的kbmain.py的注释。
+
 ```pyton
 scripts/interface/poller.py
 ```
-监听本地端口， 平台回调到poller.py，得到信息后你再调用        
+
+监听本地端口， 平台回调到poller.py，得到信息后你再调用：       
 ```pythoh
 KBEngine.chargeResponse
-```将数据放到datas参数中。
+```
+将数据放到datas参数中。
 baseapp会收到回调。
 通过KBEngine.chargeResponse能够将信息推送到baseapp层entity.charge时给入的回调，或者onLoseChargeCB接口。
