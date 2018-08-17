@@ -2,6 +2,7 @@
 ```python 
 executeRawDatabaseCommand
 ```
+
 生成的结果前面都会加上b‘’，请问这个怎么去掉？
 
 **答**：
