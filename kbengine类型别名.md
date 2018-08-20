@@ -27,7 +27,7 @@ PY_TUPLE		N
 PY_LIST			N
 MAILBOX			N
 BLOB			N
-```python
+```
 定义一个类型别名
 为什么要使用类型别名?
 
